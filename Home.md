@@ -13,5 +13,6 @@ To do list:
 - triplet training
 - C wrapper
 - python wrapper
+
 Done list:
 - get initial version uploaded to GitHub
