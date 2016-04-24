@@ -1,9 +1,9 @@
 Done list:
 - (4/26/2016) Benchmark tiny-cnn. μCNN was about 10x faster on CIFAR with smart training in my unofficial test.  For MNIST tiny-cnn claims 98.8% accuracy 13 minutes. μCNN gives similar accuracy in about a minute, but the model configuration is not the same. Nevertheless, about 10x difference.  
-- (4/26/2016) Cygwin compile working & makefile
-- (4/24/2016) cross entropy
-- (4/24/2016) finish version 1 of smart auto training
-- get initial version uploaded to GitHub
+- (4/26/2016) Cygwin compile working & makefile. 
+- (4/24/2016) Cross entropy loss added. Can specify loss function (cost) at start of epoch. 
+- (4/24/2016) Finish version 1 of smart auto training. 
+- (4/19/2016) Initial version uploaded to GitHub.
 
 To do list:
 - revisit adding ArrayFire to perform unwrap and dot.. was too slow the way I was doing it before
