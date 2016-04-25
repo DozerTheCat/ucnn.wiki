@@ -8,8 +8,9 @@ Done list:
 To do list:
 - revisit adding ArrayFire to perform unwrap and dot.. was too slow the way I was doing it before
 - add image deformation code back in
+- unwrap trick to speed convolutions
 - add opencv utilities back with example include network visualization
-- get softmax workin
+- get softmax working
 - stochastic max pooling
 - finish fractional max pool (the correct way)
 - finish support for non-square elements
