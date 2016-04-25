@@ -1,5 +1,5 @@
 Done list:
-- (4/26/2016) Benchmark tiny-cnn. μCNN was about 10x faster on CIFAR with smart training in my unofficial test.  For MNIST tiny-cnn claims 98.8% accuracy 13 minutes. μCNN gives similar accuracy in about a minute, but the model configuration is not the same. Nevertheless, about 10x difference.  
+- (4/26/2016) Benchmarked tiny-cnn. μCNN was about 10x faster on CIFAR with smart training in my unofficial test.  For MNIST tiny-cnn claims 98.8% accuracy 13 minutes. μCNN gives 90% accuracy in 30 seconds, but the model configuration is not the same. Nevertheless, it supports >10x difference. Why aren't others doing smart training? It's only a matter of time...   
 - (4/26/2016) Cygwin compile working & makefile. 
 - (4/24/2016) Cross entropy loss added. Can specify loss function (cost) at start of epoch. 
 - (4/24/2016) Finish version 1 of smart auto training. 
