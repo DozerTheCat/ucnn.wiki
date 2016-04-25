@@ -8,6 +8,8 @@ Done list:
 To do list:
 - revisit adding ArrayFire to perform unwrap and dot.. was too slow the way I was doing it before
 - add image deformation code back in
+- dropout
+- batch normalization
 - unwrap trick to speed convolutions
 - add opencv utilities back with example include network visualization
 - get softmax working
