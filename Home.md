@@ -2,7 +2,8 @@
 5/1/2016
 - Uploading latest version though there are some odd things going on. the training rate and speed are a little worse than the other day after cleaning up some code.  This version is not heavily tested. 
 - Tried AVX to speed convolution with no improvement over SSE
-- Added html [training log](https://github.com/DozerTheCat/ucnn/wiki/ucnn_cifar_log.htm) feature ![](https://github.com/DozerTheCat/ucnn/wiki/images/log_example.jpg)
+- Added html training log feature. Here is an example from CIFAR-10:
+ ![](https://github.com/DozerTheCat/ucnn/wiki/images/log_example.jpg)
  
 4/28/2016 
 - Added dropout layer type
