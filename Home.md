@@ -1,4 +1,9 @@
 ### Done list:
+5/1/2016
+- Uploading latest version though there are some odd things going on. the training rate and speed are a little worse than the other day after cleaning up some code.  This version is not heavily tested. 
+- Added html training log feature
+- Tried AVX to speed convolution with no improvement over SSE
+ 
 4/28/2016 
 - Added dropout layer type
 - Fixed initialization bug in optimizers
