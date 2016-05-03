@@ -1,4 +1,7 @@
 ### Done list:
+5/3/2016
+- project continued under [mojo-cnn](https://github.com/gnawice/mojo-cnn) under MIT license
+
 5/1/2016
 - Uploading latest version though there are some odd things going on. the training rate and speed are a little worse than the other day after cleaning up some code.  This version is not heavily tested. 
 - Tried AVX to speed convolution with no improvement over SSE
